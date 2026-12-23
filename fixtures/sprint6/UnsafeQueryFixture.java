@@ -9,3 +9,4 @@ public final class UnsafeQueryFixture {
         return statement.executeQuery("SELECT * FROM users WHERE name = '" + name + "'");
     }
 }
+    // Added after webhook setup to trigger a supported synchronize event.
